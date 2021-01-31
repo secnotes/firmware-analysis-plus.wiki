@@ -1,6 +1,10 @@
 # firmware-analysis-plus
 本项目依赖于 [firmadyne](https://github.com/firmadyne/firmadyne) 以及 [firmware-analysis-toolkit](https://github.com/attify/firmware-analysis-toolkit)，修复了其中的大量bug，可直接运行固件。
 
+版本：[FAP V0.1](https://github.com/liyansong2018/firmware-analysis-plus/releases/tag/0.1)
+
+支持系统：Ubuntu 16.04、Ubuntu 18.04、Kali 2020.02
+
 ### 准备
 源码安装 binwalk，自带的 binwalk 可能缺少某些依赖
 ```
@@ -30,7 +34,7 @@ root@kali:~/Documents/firmware-analysis-plus# python3 fat.py
 		| |     | | | | | | | | | | | | | | | | \__ \ 
 		\_|     |_| |_| |_| |_| \_| |_/ |_| |_| |___/
 
-                Welcome to the Firmware Analysis Plus - v1.0
+                Welcome to the Firmware Analysis Plus - v0.1
             By lys - https://blog.csdn.net/song_lee | @liyansong
     
 usage: fat.py [-h] [-q qemu_path] firm_path
